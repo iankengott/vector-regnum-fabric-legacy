@@ -1,5 +1,10 @@
 # Vector-Regnum AI handoff
 
+> **STOP:** this is the deprecated, frozen Fabric 1.21.1 preservation
+> repository. Do not implement roadmap work here. Continue in
+> [iankengott/vector-regnum](https://github.com/iankengott/vector-regnum) at
+> `/home/iank/Desktop/my mods/mods-editing/vector-regnum`.
+
 This file is the starting point for any AI or developer continuing the mod.
 This is the active Vector-Regnum repository, currently carrying the playable,
 verified **but deprecated** Fabric 1.21.1 alpha as its migration baseline.

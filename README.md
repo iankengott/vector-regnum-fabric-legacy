@@ -1,11 +1,9 @@
-# Vector-Regnum
+# Vector-Regnum — Fabric legacy snapshot
 
-> **Platform status (2026-08-13):** this is the active Vector-Regnum repository,
-> currently carrying the verified Fabric 1.21.1 alpha as its migration baseline.
-> The Fabric implementation is deprecated and frozen for new gameplay work;
-> **active development targets NeoForge 1.21.1** through roadmap priority 20.
-> The frozen Fabric repository and all companion projects are listed in
-> [docs/REPOSITORY_MAP.md](docs/REPOSITORY_MAP.md).
+> **Deprecated and frozen:** this repository preserves the verified priorities
+> 1–19 Fabric 1.21.1 alpha. Do not develop new gameplay here. Active
+> Vector-Regnum development and the NeoForge 1.21.1 migration live at
+> [iankengott/vector-regnum](https://github.com/iankengott/vector-regnum).
 
 *The Realm of Direction* is a programming-magic mod. Players arrange sigils on
 geometric circles, read clockwise around
